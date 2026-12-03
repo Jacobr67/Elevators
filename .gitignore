@@ -1,0 +1,13 @@
+build/
+build-classes/
+pkg/
+out/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+!tools/lib/*.jar
+.idea/
+*.iml
+.DS_Store
+node_modules/
