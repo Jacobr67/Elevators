@@ -1,0 +1,16 @@
+# Collision points for the elevator cabin (model units, x y z). Each point blocks about 0.5 around it
+# (the game collides points closer than 1.0). Only the walls get points: the doorway (+Z) and the inside stay free.
+# back corners, back middle
+-1.3 0.5 -1.3
+ 0.0 0.5 -1.3
+ 1.3 0.5 -1.3
+-1.3 1.6 -1.3
+ 0.0 1.6 -1.3
+ 1.3 1.6 -1.3
+# side middles
+-1.3 0.5 0.0
+ 1.3 0.5 0.0
+-1.3 1.6 0.0
+ 1.3 1.6 0.0
+# (0.6.2) no front corner points: each point blocks about 1.0 around it, so they narrowed the doorway to
+# about 0.6 and you could only walk in or out straight on. The side points keep the side walls solid.

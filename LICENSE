@@ -1,0 +1,23 @@
+CREDITS AND LICENSE - Elevators 0.7.0 (mod for EdenMods)
+========================================================
+
+AUTHOR
+- Elevators (code, 3D models, descriptors, documentation): Jacob Rasmussen.
+
+LICENSE
+- Elevators: All rights reserved unless stated otherwise.
+
+THIRD-PARTY SOFTWARE
+- None bundled in this mod. It requires EdenMods (Eden Mod Loader 0.7.0+), which bundles
+  ASM 9.7.1 under the BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+
+GAME CONTENT AND AFFILIATION
+- No Osaris Games files are included in this download. No game files are copied, modified or
+  redistributed.
+- At runtime the mods only reference the game's own assets (models, textures, sounds) that are
+  already in your game installation.
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.
+- The Elevator Base Compartment reuses the game's own Base Compartment wall, corner, roof,
+  border and Interior Door parts by reference at runtime; those parts are not included here.
+  The other elevator models are new models made for this mod.

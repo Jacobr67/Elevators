@@ -1,0 +1,24 @@
+{
+  "id": "elevators",
+  "name": "Elevators (1.11)",
+  "version": "0.7.0",
+  "author": "Jacob Rasmussen",
+  "loaderApi": 2,
+  "description": "Elevator Base Compartment (a copy of the game's Base Compartment with an Interior Door and a big elevator cabin; stack them for a lift; in the Living Compartment section), plus an Exterior Elevator (with support tower) and an Elevator Call Station in the Detail parts section. All elevator code is in elevators.jar (needs Eden Mod Loader 0.7.0+).",
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "singleplayerOnly": true,
+  "entrypoint": "edenmod.mods.elevators.ElevatorsMod",
+  "data": {
+    "models": [
+      "data/models"
+    ],
+    "descriptors": [
+      "data/descriptors"
+    ],
+    "menu": [
+      "data/menu.json"
+    ]
+  }
+}

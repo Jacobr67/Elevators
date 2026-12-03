@@ -1,0 +1,12 @@
+# Interior Elevator collision points (model units, door at +Z). Only around the walls: doorway and inside stay free.
+# (0.6.2) front corner points removed so the doorway is wide enough to walk through at an angle.
+-1.35 0.5 -1.35
+0 0.5 -1.35
+1.35 0.5 -1.35
+-1.35 0.5 0
+1.35 0.5 0
+-1.35 1.6 -1.35
+0 1.6 -1.35
+1.35 1.6 -1.35
+-1.35 1.6 0
+1.35 1.6 0

@@ -1,0 +1,35 @@
+{
+  "_comment": "Detail parts: elevators + call station (cost of the Vehicle Charge Panel #161). Living Compartment: the Elevator Base Compartment, cost = Living Compartment x1.5 (falls back to #161 if that template is not found). (0.6.5: the old standalone Interior Elevator is no longer in the menu; its descriptor and model stay so placed ones keep working.)",
+  "categories": [
+    {
+      "category": "Detail parts",
+      "insertBefore": "Blocks",
+      "entries": [
+        {
+          "piece": "mod:elevator",
+          "name": "Exterior Elevator",
+          "like": "#161",
+          "description": "Exterior Elevator with a metal support tower that grows up to the highest call station. Place an Elevator Call Station on the floor in front of it on every floor you want to stop at, then call it with a station and use the cabin to ride."
+        },
+        {
+          "piece": "mod:callstation",
+          "name": "Elevator Call Station",
+          "like": "#161",
+          "description": "Call station for the mod elevators. Place one on the floor right in front of an elevator (beside the door) on each floor. Use it to call the elevator to that floor."
+        }
+      ]
+    },
+    {
+      "category": "Living Compartment",
+      "entries": [
+        {
+          "piece": "mod:elevator-module",
+          "name": "Elevator Base Compartment",
+          "like": "Living Compartment|Base Compartment|#161",
+          "costScale": 1.5,
+          "description": "A copy of the Base Compartment with an Interior Door on one side and a big elevator cabin inside. Snaps like a Base Compartment. Stack them on top of each other: one shaft, one cabin, every compartment is a floor. Call panel beside the door, floor panel inside the cabin."
+        }
+      ]
+    }
+  ]
+}

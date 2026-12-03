@@ -1,0 +1,10 @@
+# Elevator Base Compartment collision points (model units, Interior Door at +Z, room centre at 0,0).
+# Points sit inside the walls (they are mainly there so the walls and panels can be clicked).
+# The doorway (|x| < 1.2 on +Z) stays free; walls, floors and the landing door are also guarded by the loader.
+-3 1.1 -3
+0 1.1 -3
+3 1.1 -3
+-3 1.1 0
+3 1.1 0
+-3 1.1 3
+3 1.1 3
